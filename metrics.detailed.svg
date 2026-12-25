@@ -296,14 +296,14 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="132.74139051431737" height="8" fill="#ff0000"/>
-                    <rect mask="url(#languages-bar)" x="132.74139051431737" y="0" width="83.01225931532272" height="8" fill="#ffa500"/>
-                    <rect mask="url(#languages-bar)" x="215.7536498296401" y="0" width="79.49533802305785" height="8" fill="#ffff00"/>
-                    <rect mask="url(#languages-bar)" x="295.24898785269795" y="0" width="59.44100775116482" height="8" fill="#008000"/>
-                    <rect mask="url(#languages-bar)" x="354.68999560386277" y="0" width="39.980815809522205" height="8" fill="#0000ff"/>
-                    <rect mask="url(#languages-bar)" x="394.67081141338497" y="0" width="38.35024401246877" height="8" fill="#4b0082"/>
-                    <rect mask="url(#languages-bar)" x="433.0210554258537" y="0" width="20.19505653217658" height="8" fill="#ee82ee"/>
-                    <rect mask="url(#languages-bar)" x="453.2161119580303" y="0" width="6.783888041969684" height="8" fill="#162221"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="161.22700654815415" height="8" fill="#ff0000"/>
+                    <rect mask="url(#languages-bar)" x="161.22700654815415" y="0" width="89.80242749631117" height="8" fill="#ffa500"/>
+                    <rect mask="url(#languages-bar)" x="251.0294340444653" y="0" width="55.85176719635713" height="8" fill="#ffff00"/>
+                    <rect mask="url(#languages-bar)" x="306.8812012408224" y="0" width="54.366884009325524" height="8" fill="#008000"/>
+                    <rect mask="url(#languages-bar)" x="361.24808525014794" y="0" width="39.99271136838122" height="8" fill="#0000ff"/>
+                    <rect mask="url(#languages-bar)" x="401.24079661852915" y="0" width="27.29528017226361" height="8" fill="#4b0082"/>
+                    <rect mask="url(#languages-bar)" x="428.5360767907928" y="0" width="26.899631877645966" height="8" fill="#ee82ee"/>
+                    <rect mask="url(#languages-bar)" x="455.43570866843874" y="0" width="4.564291331561246" height="8" fill="#162221"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -312,11 +312,11 @@
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                     <path fill="#ff0000" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                                 </svg>
-                                TypeScript
+                                HTML
                             </div>
                             <small>
-                                <div>1.50 MB</div>
-                                <div>28.86%</div>
+                                <div>2.72 MB</div>
+                                <div>35.05%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -324,11 +324,11 @@
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                     <path fill="#ffff00" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                                 </svg>
-                                JavaScript
+                                Java
                             </div>
                             <small>
-                                <div>901 kB</div>
-                                <div>17.28%</div>
+                                <div>940 kB</div>
+                                <div>12.14%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -336,10 +336,10 @@
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                     <path fill="#0000ff" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                                 </svg>
-                                Kotlin
+                                Dart
                             </div>
                             <small>
-                                <div>453 kB</div>
+                                <div>673 kB</div>
                                 <div>8.69%</div>
                             </small>
                         </div>
@@ -348,11 +348,11 @@
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                     <path fill="#ee82ee" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                                 </svg>
-                                HTML
+                                Kotlin
                             </div>
                             <small>
-                                <div>228 kB</div>
-                                <div>4.39%</div>
+                                <div>453 kB</div>
+                                <div>5.85%</div>
                             </small>
                         </div>
                     </section>
@@ -362,11 +362,11 @@
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                     <path fill="#ffa500" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                                 </svg>
-                                Java
+                                TypeScript
                             </div>
                             <small>
-                                <div>940 kB</div>
-                                <div>18.05%</div>
+                                <div>1.51 MB</div>
+                                <div>19.52%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -374,11 +374,11 @@
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                     <path fill="#008000" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                                 </svg>
-                                Dart
+                                JavaScript
                             </div>
                             <small>
-                                <div>673 kB</div>
-                                <div>12.92%</div>
+                                <div>915 kB</div>
+                                <div>11.82%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -389,8 +389,8 @@
                                 CSS
                             </div>
                             <small>
-                                <div>434 kB</div>
-                                <div>8.34%</div>
+                                <div>459 kB</div>
+                                <div>5.93%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -402,7 +402,7 @@
                             </div>
                             <small>
                                 <div>76.8 kB</div>
-                                <div>1.47%</div>
+                                <div>0.99%</div>
                             </small>
                         </div>
                     </section>
@@ -499,7 +499,7 @@
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 24 Dec 2026, 10:37:59 (timezone Asia/Kolkata) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 25 Dec 2026, 10:24:23 (timezone Asia/Kolkata) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
